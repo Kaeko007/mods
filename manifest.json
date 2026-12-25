@@ -776,17 +776,6 @@
       "side": "BOTH"
     },
     {
-      "modId": "rustspeed",
-      "displayName": "RustSpeed",
-      "version": "1.0.0",
-      "fileName": "rustspeed-neoforge-1.21.1-1.0.0.jar",
-      "downloadUrl": "https://github.com/Kaeko007/mods/releases/download/v1.0/rustspeed-neoforge-1.21.1-1.0.0.jar",
-      "sha256": "7f420774d37abaf3adf3219643eda68108f27a4e428843c73bcd8e9ee446a306",
-      "size": 21238,
-      "required": true,
-      "side": "BOTH"
-    },
-    {
       "modId": "storagedrawers",
       "displayName": "Storage Drawers",
       "version": "13.11.4",
